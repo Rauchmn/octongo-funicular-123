@@ -1,4 +1,4 @@
-            div#card {
+            div.card {
                 background:silver;
                 text-shadow:3px 3px 3px black;
             }
